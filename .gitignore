@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model artifacts
+*.pth
+*.pt
+*.ckpt
+
+# Large data outputs
+data/raw_videos/*
+!data/raw_videos/.gitkeep
+
+data/frames/*
+!data/frames/.gitkeep
+
+data/faces_224/*
+!data/faces_224/.gitkeep
+
+data/splits/train/real/*
+!data/splits/train/real/.gitkeep
+data/splits/train/fake/*
+!data/splits/train/fake/.gitkeep
+data/splits/val/real/*
+!data/splits/val/real/.gitkeep
+data/splits/val/fake/*
+!data/splits/val/fake/.gitkeep
+data/splits/test/real/*
+!data/splits/test/real/.gitkeep
+data/splits/test/fake/*
+!data/splits/test/fake/.gitkeep
+
+checkpoints/*
+!checkpoints/.gitkeep
